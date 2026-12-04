@@ -22,6 +22,7 @@ I also run **ByGrandeur**, an independent art, design, and code studio for creat
 
 - Embedded Systems & Computer Systems
 - Robotics & Physical AI
+- WebGL and Graphics Programming
 - Industrial Design
 
 ---

@@ -6,7 +6,7 @@
 
 I'm a Computer Engineering undergraduate interested in understanding computers from the ground up and building things that interact with the physical world.
 
-My current focus is **embedded systems engineering**, with a long-term interest in robotics and the intersection of **art, design, and intelligent machines**.
+My current focus is **embedded systems software engineering**, with a long-term interest in robotics and the intersection of **art, design, and intelligent machines**.
 
 I also run **ByGrandeur**, an independent art, design, and code studio for creative exploration through making.
 
@@ -23,8 +23,6 @@ I also run **ByGrandeur**, an independent art, design, and code studio for creat
 - Embedded Systems & Computer Systems
 - Robotics & Physical AI
 - Industrial Design
-- Creative Technology
-- Art, Design & Engineering
 
 ---
 

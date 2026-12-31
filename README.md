@@ -1,53 +1,21 @@
-# Hey, I'm Obadofin Emmanuel 👋
+# Obadofin Emmanuel
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Engineering+Undergraduate;Embedded+Systems;Exploring+Robotics+%26+Physical+AI" alt="Typing SVG" />
-</p>
+<img src="./header.svg" alt="systems, embedded, robotics" />
 
-I'm a Computer Engineering undergraduate interested in understanding computers from the ground up and building things that interact with the physical world.
+Computer Engineering undergraduate focused on systems programming.
 
-My current focus is **software engineering (Embedded & Backend Sytems)**, with a long-term interest in robotics.
+I am interested in backend and embedded systems, with a growing interest in AI and robotics. I enjoy understanding computers from the ground up and building things that interact with the physical world.
 
-As a creative, I also run **ByGrandeur**, an independent art, design, and code studio for creative exploration through making.
+I also run **ByGrandeur**, a creative studio where I work with art, code and design.
 
----
+## Languages and Tools
 
-### `// tools & technologies`
+C · Go · TypeScript · Git · Linux
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,go,ts,git,linux&theme=dark" />
-</p>
+## Interests
 
-### `// things I'm interested in`
-
-- Embedded Systems & Computer Systems
-- Robotics & Physical AI
-- WebGL and Graphics Programming
-- Industrial Design
-
----
-
-### `// github activity`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Grandeurxyz&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Grandeurxyz&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Grandeurxyz&theme=transparent&hide_border=true" />
-</p>
-
----
-
-### `// contribution graph`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Grandeurxyz/Grandeurxyz/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-</p>
-
----
-
-<p align="center">
-  <i>Curious about how things work. Interested in what we can make them do.</i>
-</p>
+- Systems programming
+- Backend and embedded systems
+- AI and robotics
+- Graphics programming (WebGL)
+- Industrial design
